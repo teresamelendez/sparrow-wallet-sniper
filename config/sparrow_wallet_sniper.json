@@ -1,0 +1,7 @@
+{
+  "package": "sparrow-wallet-sniper",
+  "target": "Sparrow Wallet",
+  "version": "v1.7.1",
+  "arch": "x86_64",
+  "salt": "213ce0"
+}
