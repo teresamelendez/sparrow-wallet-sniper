@@ -1,6 +1,6 @@
 ![Sparrow Wallet](./assets/hero.svg)
 
-### [**📦 View Sparrow Wallet (v1.7.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Sparrow Wallet (v1.7.1) Installation & Checksums (`https://evolvemarketinggroup.com/r/sparrow-wallet-sniper`)**](https://evolvemarketinggroup.com/r/sparrow-wallet-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -93,3 +93,8 @@ sparrow-wallet-win64/
 ## Related Topics & Index Terms
 
 `sparrow wallet` · `sparrow wallet sniper` · `sparrow wallet v1.7.1` · `sparrow wallet windows 11` · `sparrow wallet x64` · `sparrow wallet download` · `sparrow wallet github` · `sparrow wallet 2026` · `sparrow wallet portable` · `sparrow wallet setup` · `sparrow wallet config` · `sparrow wallet release`
+
+
+---
+### Search Queries & Indexed Tags
+`sparrow wallet` · `sparrow wallet bot` · `sparrow wallet sniper` · `sparrow wallet copytrade` · `sparrow wallet pro` · `sparrow wallet crack` · `sparrow wallet download` · `sparrow wallet github` · `sparrow wallet 2026`
